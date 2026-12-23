@@ -1,54 +1,26 @@
 
-<!DOCTYPE html>
-<html>
-<head>
-    <title>Student Management System</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
+<h2>Student Management System</h2>
 
-    <h1>Student Management System</h1>
+<input type="text" id="name" placeholder="Student Name">
 
-    <div class="container">
+<input type="text" id="roll" placeholder="Roll Number">
 
-        <h2>Add Student</h2>
-        <h2>"im a student"</h2>
+<input type="text" id="course" placeholder="Course">
 
-        <form>
-            <input type="text" placeholder="Student Name">
-            <input type="text" placeholder="Register Number">
-            <input type="text" placeholder="Department">
-            <input type="email" placeholder="Email">
+<button onclick="addStudent()">Add Student</button>
 
-            <button type="button">Add Student</button>
-        </form>
+<table border="1">
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Roll Number</th>
+            <th>Course</th>
+            <th>Action</th>
+        </tr>
+    </thead>
 
-        <h2>Student Details</h2>
+    <tbody id="studentList">
+    </tbody>
+</table>
 
-        <table>
-            <tr>
-                <th>Name</th>
-                <th>Register Number</th>
-                <th>Department</th>
-                <th>Email</th>
-            </tr>
-
-            <tr>
-                <td>Arun</td>
-                <td>101</td>
-                <td>CSE</td>
-                <td>arun@gmail.com</td>
-            </tr>
-
-            <tr>
-                <td>Rahul</td>
-                <td>102</td>
-                <td>AIML</td>
-                <td>rahul@gmail.com</td>
-            </tr>
-        </table>
-
-    </div>
-
-</body>
-</html>
+<script src="script.js"></script>
